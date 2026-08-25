@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Developer Dashboard</title>
+    <meta name="description" content="Developer dashboard with a theme toggle and a hacked-screen warning effect.">
+    <link rel="stylesheet" href="style.css">
+    <script defer src="script.js"></script>
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <div class="brand">
+                <div class="logo" aria-hidden="true">⚙️</div>
+                <div>
+                    <strong>Developer Dashboard</strong>
+                    <div><small>Operations • Planning • Delivery</small></div>
+                </div>
+            </div>
+
+            <div class="nav-actions">
+                <nav aria-label="Main navigation">
+                    <a href="#metrics">Metrics</a>
+                    <a href="#management">Management</a>
+                </nav>
+                <button id="themeToggle" class="btn" aria-pressed="false" title="Toggle theme">Toggle Theme</button>
+            </div>
+        </header>
+
+        <main id="main">
+            <section id="metrics" class="feature-box fade-up">
+                <h2>Quarterly Performance</h2>
+                <table>
+                    <caption>Employee Output Metrics</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Team Member</th>
+                            <th scope="col">Role</th>
+                            <th scope="col">Tasks Completed</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <th scope="row">Alex Reyes</th>
+                            <td>Frontend Dev</td>
+                            <td>42</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Jordan Lee</th>
+                            <td>Backend Dev</td>
+                            <td>57</td>
+                        </tr>
+                    </tbody>
+                    <tfoot>
+                        <tr>
+                            <th colspan="2">Total Completed</th>
+                            <td>99</td>
+                        </tr>
+                    </tfoot>
+                </table>
+            </section>
+
+            <section id="management" class="feature-box fade-up">
+                <h2>Task Assignment Form</h2>
+                <form id="contactForm" action="#" method="POST">
+                    <fieldset>
+                        <legend>Task Specifications</legend>
+
+                        <label for="task-name">Task Name:</label>
+                        <input type="text" id="task-name" name="name" placeholder="Fix login bug" required>
+
+                        <label for="priority">Priority Level:</label>
+                        <select id="priority" name="priorityLevel">
+                            <option value="low">Low</option>
+                            <option value="medium" selected>Medium</option>
+                            <option value="high">High</option>
+                        </select>
+
+                        <label for="deadline">Due Date:</label>
+                        <input type="date" id="deadline" name="dueDate">
+                    </fieldset>
+
+                    <fieldset>
+                        <legend>Development Preferences</legend>
+                        <p>Select environment details:</p>
+                        <input type="checkbox" id="env-prod" name="env" value="production">
+                        <label for="env-prod">Deploy directly to Production</label>
+                    </fieldset>
+
+                    <button class="btn" type="submit">Assign Task</button>
+                </form>
+            </section>
+
+            <section class="gift-box fade-up" aria-labelledby="giftTitle">
+                <div class="gift-content">
+                    <div class="gift-copy">
+                        <p class="gift-badge">Limited Offer</p>
+                        <h2 id="giftTitle">Free iPhone 16 Pro</h2>
+                        <p>Claim your exclusive reward in just 30 seconds. This offer is available for a limited time on selected devices.</p>
+                    </div>
+                    <div class="gift-device" aria-hidden="true">
+                        <div class="device-frame">
+                            <div class="device-notch"></div>
+                            <div class="device-screen"></div>
+                        </div>
+                    </div>
+                </div>
+                <button type="button" class="gift-trigger">Claim Your Gift</button>
+            </section>
+        </main>
+
+        <footer class="footer">
+            <p>&copy; 2026 Admin Portal. All rights reserved.</p>
+        </footer>
+    </div>
+
+    <div id="hackedOverlay" class="hacked-overlay" aria-live="assertive" aria-hidden="true">
+        <div class="hacked-panel">
+            <div class="hacked-header">
+                <span class="signal-dot"></span>
+                <span class="hacked-tag">Threat Response Unit</span>
+            </div>
+            <h2 id="hackedTitle">UNAUTHORIZED ACCESS DETECTED</h2>
+            <p class="hacked-subtitle" id="hackedSubtitle">Endpoint integrity has been compromised.</p>
+            <div class="terminal-box">
+                <p>&gt; Scanning perimeter defenses...</p>
+                <p>&gt; Breach signature matched: external intrusion</p>
+                <p>&gt; Privilege escalation confirmed</p>
+                <p class="hacked-code">[ ACCESS GRANTED ]</p>
+            </div>
+            <p class="hacked-status">SYSTEM LOCKDOWN ACTIVE • USER INPUT DISABLED</p>
+            <p class="hacking-part">HACKING PART</p>
+        </div>
+    </div>
+</body>
+</html>

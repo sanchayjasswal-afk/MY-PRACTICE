@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>My First Webpage — Alternate Design</title>
+    <meta name="description" content="Alternate design: modern, responsive starter site with theme toggle.">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script defer src="script.js"></script>
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <div class="container">
+        <header class="header">
+            <div class="brand">
+                <div class="logo" aria-hidden="true">🌐</div>
+                <div>
+                    <strong>My Website</strong>
+                    <div><small>Alternate Design • Clean • Fast</small></div>
+                </div>
+            </div>
+
+            <div class="nav-actions">
+                <nav aria-label="Main navigation">
+                    <a href="#features">Features</a>
+                    <a href="#contact">Contact</a>
+                </nav>
+                <button id="themeToggle" class="btn" aria-pressed="false" title="Toggle theme">Toggle Theme</button>
+            </div>
+        </header>
+
+        <main id="main">
+            <section class="hero fade-up" aria-labelledby="heroTitle">
+                <div>
+                    <h1 id="heroTitle">Alternate design: bold, minimal, modern</h1>
+                    <p>Try this design if you want a cleaner, more prominent hero and clear CTAs.</p>
+                    <p><a class="btn" href="#contact">Start Now</a> <a class="btn ghost" href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank" rel="noopener noreferrer">Learn HTML</a></p>
+                </div>
+                <div>
+                    <img src="https://via.placeholder.com/900x560.png?text=Alternate+Hero" alt="Alternate layout preview" class="media" loading="lazy">
+                </div>
+            </section>
+
+            <section id="features" class="grid features fade-up" aria-labelledby="featuresTitle">
+                <h2 id="featuresTitle" style="grid-column:1/-1">What this design gives you</h2>
+                <article class="feature" aria-labelledby="a1">
+                    <h3 id="a1">Hero-first focus</h3>
+                    <p>Large headline, clear call-to-action.</p>
+                </article>
+                <article class="feature" aria-labelledby="a2">
+                    <h3 id="a2">Flexible layout</h3>
+                    <p>Grid-driven sections adapt to content.</p>
+                </article>
+                <article class="feature" aria-labelledby="a3">
+                    <h3 id="a3">Theme support</h3>
+                    <p>Light and dark themes via the theme toggle.</p>
+                </article>
+            </section>
+
+            <section id="contact" class="contact fade-up" aria-labelledby="contactTitle">
+                <h2 id="contactTitle">Contact / Trial</h2>
+                <form id="contactForm">
+                    <label class="label">Name <input class="input" name="name" type="text" placeholder="Your name" required></label>
+                    <label class="label">Email <input class="input" name="email" type="email" placeholder="you@example.com" required></label>
+                    <label class="label">Message <textarea name="message" placeholder="Tell us about your project"></textarea></label>
+                    <p><button class="btn" type="submit">Request Trial</button></p>
+                </form>
+            </section>
+        </main>
+
+        <footer class="footer">
+            <p>&copy; 2026 My Website — Alternate Design</p>
+        </footer>
+    </div>
+</body>
+</html>
